@@ -57,6 +57,5 @@ arithmeticSeries a d n = (n' + 1) * (a + d * n' / 2)
 
 -- | Geometric series
 geometricSeries :: Double -> Double -> Int -> Double
-geometricSeries a r n
-  | r == 1 = a * (fromIntegral n + 1)
-  | otherwise = a * (1 - r ^ (n + 1)) / (1 - r)
+geometricSeries a 1 n = a * (fromIntegral n + 1)
+geometricSeries a r n = a * (1 - r ^ (n + 1)) / (1 - r)
