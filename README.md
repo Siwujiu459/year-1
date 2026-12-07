@@ -1,2 +1,8 @@
-# year-1
-大一课程资料：Haskell 与 Kotlin 的笔记和课件
+# 大一
+
+Haskell 与 Kotlin 的课程笔记和课件。
+
+| 课程 | 笔记 | 课件 |
+| --- | --- | --- |
+| Haskell | [notes](haskell/notes/) | [ppt](haskell/ppt/) |
+| Kotlin | [Notes](kotlin/Notes/) | [ppt](kotlin/ppt/) |
