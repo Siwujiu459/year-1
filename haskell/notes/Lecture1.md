@@ -1,4 +1,4 @@
-# Lesson 1
+# Lecture 1
 
 In mathematics, a function associates an output value for each value in the input.
 In haskell, we like to give function names, and they must start with a lowercase letter.
